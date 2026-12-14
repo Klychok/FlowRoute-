@@ -1,0 +1,59 @@
+﻿<UserControl x:Class="FlowRoute.Views.DomainsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+	<Grid Margin="24">
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="*"/>
+		</Grid.RowDefinitions>
+
+		<StackPanel Grid.Row="0" Margin="0,0,0,24">
+			<TextBlock Text="{DynamicResource Domains.Title}" Style="{StaticResource TitleTextStyle}"/>
+			<TextBlock Text="{DynamicResource Domains.Subtitle}" Style="{StaticResource SubtitleTextStyle}" Margin="0,4,0,0"/>
+		</StackPanel>
+
+		<Grid Grid.Row="1">
+			<Grid.ColumnDefinitions>
+				<ColumnDefinition Width="*"/>
+				<ColumnDefinition Width="16"/>
+				<ColumnDefinition Width="*"/>
+			</Grid.ColumnDefinitions>
+
+			<Border Grid.Column="0" Style="{StaticResource CardStyle}">
+				<Grid>
+					<Grid.RowDefinitions>
+						<RowDefinition Height="Auto"/>
+						<RowDefinition Height="*"/>
+					</Grid.RowDefinitions>
+					<Grid Margin="0,0,0,12">
+						<Grid.ColumnDefinitions>
+							<ColumnDefinition Width="*"/>
+							<ColumnDefinition Width="Auto"/>
+						</Grid.ColumnDefinitions>
+						<TextBlock Text="{DynamicResource Domains.HostList}" Style="{StaticResource SectionHeaderStyle}"/>
+						<TextBlock Grid.Column="1" Text="{Binding HostListCount, StringFormat={}{0} строк}" Style="{StaticResource MutedTextStyle}" VerticalAlignment="Center"/>
+					</Grid>
+					<TextBox Grid.Row="1" Text="{Binding HostList, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource MultilineTextBoxStyle}"/>
+				</Grid>
+			</Border>
+
+			<Border Grid.Column="2" Style="{StaticResource CardStyle}">
+				<Grid>
+					<Grid.RowDefinitions>
+						<RowDefinition Height="Auto"/>
+						<RowDefinition Height="*"/>
+					</Grid.RowDefinitions>
+					<Grid Margin="0,0,0,12">
+						<Grid.ColumnDefinitions>
+							<ColumnDefinition Width="*"/>
+							<ColumnDefinition Width="Auto"/>
+						</Grid.ColumnDefinitions>
+						<TextBlock Text="{DynamicResource Domains.ExcludeList}" Style="{StaticResource SectionHeaderStyle}"/>
+						<TextBlock Grid.Column="1" Text="{Binding ExcludeListCount, StringFormat={}{0} строк}" Style="{StaticResource MutedTextStyle}" VerticalAlignment="Center"/>
+					</Grid>
+					<TextBox Grid.Row="1" Text="{Binding ExcludeList, UpdateSourceTrigger=PropertyChanged}" Style="{StaticResource MultilineTextBoxStyle}"/>
+				</Grid>
+			</Border>
+		</Grid>
+	</Grid>
+</UserControl>

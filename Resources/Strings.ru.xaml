@@ -1,0 +1,104 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+
+	<sys:String x:Key="App.Title">FlowRoute</sys:String>
+	<sys:String x:Key="App.Subtitle">Менеджер раздельного туннелирования</sys:String>
+
+	<sys:String x:Key="Common.Ok">ОК</sys:String>
+	<sys:String x:Key="Common.Cancel">Отмена</sys:String>
+	<sys:String x:Key="Common.Save">Сохранить</sys:String>
+	<sys:String x:Key="Common.Close">Закрыть</sys:String>
+	<sys:String x:Key="Common.Apply">Применить</sys:String>
+	<sys:String x:Key="Common.Delete">Удалить</sys:String>
+	<sys:String x:Key="Common.Edit">Изменить</sys:String>
+	<sys:String x:Key="Common.Add">Добавить</sys:String>
+	<sys:String x:Key="Common.Remove">Убрать</sys:String>
+	<sys:String x:Key="Common.Browse">Обзор</sys:String>
+	<sys:String x:Key="Common.Refresh">Обновить</sys:String>
+	<sys:String x:Key="Common.Loading">Загрузка…</sys:String>
+	<sys:String x:Key="Common.Search">Поиск</sys:String>
+	<sys:String x:Key="Common.None">Нет</sys:String>
+
+	<sys:String x:Key="Nav.Dashboard">Панель управления</sys:String>
+	<sys:String x:Key="Nav.Strategies">Стратегии</sys:String>
+	<sys:String x:Key="Nav.SplitTunnel">Split-Tunneling</sys:String>
+	<sys:String x:Key="Nav.Domains">Домены</sys:String>
+	<sys:String x:Key="Nav.Diagnostic">Диагностика</sys:String>
+	<sys:String x:Key="Nav.Settings">Настройки</sys:String>
+	<sys:String x:Key="Nav.Logs">Журнал</sys:String>
+
+	<sys:String x:Key="Engine.Status.Stopped">Остановлено</sys:String>
+	<sys:String x:Key="Engine.Status.Starting">Запуск…</sys:String>
+	<sys:String x:Key="Engine.Status.Running">Активно</sys:String>
+	<sys:String x:Key="Engine.Status.Stopping">Остановка…</sys:String>
+	<sys:String x:Key="Engine.Status.Error">Ошибка</sys:String>
+	<sys:String x:Key="Engine.Start">Запустить</sys:String>
+	<sys:String x:Key="Engine.Stop">Остановить</sys:String>
+	<sys:String x:Key="Engine.Restart">Перезапустить</sys:String>
+	<sys:String x:Key="Engine.CurrentStrategy">Текущая стратегия</sys:String>
+	<sys:String x:Key="Engine.NoneSelected">Не выбрана</sys:String>
+	<sys:String x:Key="Engine.Status">Статус</sys:String>
+	<sys:String x:Key="Engine.Uptime">Время работы</sys:String>
+	<sys:String x:Key="Engine.DriverStatus">Драйвер WinDivert</sys:String>
+	<sys:String x:Key="Engine.DriverActive">Активен</sys:String>
+
+	<sys:String x:Key="Dashboard.ProfileTitle">Активный профиль DPI</sys:String>
+	<sys:String x:Key="Dashboard.TcpPorts">TCP-порты</sys:String>
+	<sys:String x:Key="Dashboard.UdpPorts">UDP-порты</sys:String>
+	<sys:String x:Key="Dashboard.SplitTunnelTitle">Split-Tunneling</sys:String>
+	<sys:String x:Key="Dashboard.TunneledApps">В туннеле</sys:String>
+	<sys:String x:Key="Dashboard.ExcludedApps">Исключения (Игры)</sys:String>
+	<sys:String x:Key="Dashboard.NetworkTitle">Состояние сети</sys:String>
+	<sys:String x:Key="Dashboard.RunDiagnostic">Полная диагностика</sys:String>
+
+	<sys:String x:Key="Strategies.Title">Стратегии обхода DPI</sys:String>
+	<sys:String x:Key="Strategies.Subtitle">Выбор и тестирование стратегий winws.exe</sys:String>
+	<sys:String x:Key="Strategies.Name">Название</sys:String>
+	<sys:String x:Key="Strategies.Description">Описание</sys:String>
+	<sys:String x:Key="Strategies.Arguments">Аргументы</sys:String>
+	<sys:String x:Key="Strategies.Benchmark">Бенчмарк</sys:String>
+	<sys:String x:Key="Strategies.Apply">Применить</sys:String>
+	<sys:String x:Key="Strategies.BenchmarkAll">Бенчмарк всех стратегий</sys:String>
+	<sys:String x:Key="Strategies.Inspector">Инспектор стратегии</sys:String>
+	<sys:String x:Key="Strategies.ApplyAndStart">Применить и запустить</sys:String>
+
+	<sys:String x:Key="SplitTunnel.Title">Раздельное туннелирование</sys:String>
+	<sys:String x:Key="SplitTunnel.Subtitle">Управление списком приложений и исключений</sys:String>
+	<sys:String x:Key="SplitTunnel.Tunneled">Через обход DPI / Туннель</sys:String>
+	<sys:String x:Key="SplitTunnel.Excluded">Напрямую (Игры — без задержек)</sys:String>
+	<sys:String x:Key="SplitTunnel.AddProcess">Добавить .exe</sys:String>
+	<sys:String x:Key="SplitTunnel.AddGame">Добавить игру</sys:String>
+	<sys:String x:Key="SplitTunnel.Preset">Добавить Discord и браузеры</sys:String>
+
+	<sys:String x:Key="Domains.Title">Списки доменов</sys:String>
+	<sys:String x:Key="Domains.Subtitle">Пользовательские списки для hostlist и ipset</sys:String>
+	<sys:String x:Key="Domains.HostList">hostlist-custom.txt</sys:String>
+	<sys:String x:Key="Domains.ExcludeList">ipset-exclude.txt</sys:String>
+	<sys:String x:Key="Domains.LinesCount">Строк</sys:String>
+
+	<sys:String x:Key="Diagnostic.Title">Сетевая диагностика</sys:String>
+	<sys:String x:Key="Diagnostic.Subtitle">Проверка доступности сервисов и качества соединения</sys:String>
+	<sys:String x:Key="Diagnostic.Run">Запустить проверку</sys:String>
+	<sys:String x:Key="Diagnostic.Ping">Пинг</sys:String>
+	<sys:String x:Key="Diagnostic.Jitter">Джиттер</sys:String>
+	<sys:String x:Key="Diagnostic.Passed">Успешно</sys:String>
+	<sys:String x:Key="Diagnostic.Failed">Ошибка</sys:String>
+
+	<sys:String x:Key="Settings.Title">Настройки</sys:String>
+	<sys:String x:Key="Settings.Language">Язык интерфейса</sys:String>
+	<sys:String x:Key="Settings.AutoStart">Автозапуск при входе в систему</sys:String>
+	<sys:String x:Key="Settings.RunAsAdmin">Запуск от имени администратора</sys:String>
+	<sys:String x:Key="Settings.CheckUpdates">Проверять обновления</sys:String>
+
+	<sys:String x:Key="Logs.Title">Журнал событий</sys:String>
+	<sys:String x:Key="Logs.Clear">Очистить</sys:String>
+	<sys:String x:Key="Logs.Copy">Копировать</sys:String>
+	<sys:String x:Key="Logs.SearchPlaceholder">Поиск по журналу...</sys:String>
+
+	<sys:String x:Key="Toast.Saved">Сохранено</sys:String>
+	<sys:String x:Key="Toast.Deleted">Удалено</sys:String>
+	<sys:String x:Key="Toast.Error">Произошла ошибка</sys:String>
+	<sys:String x:Key="Toast.UpdateAvailable">Доступна новая версия</sys:String>
+
+</ResourceDictionary>
